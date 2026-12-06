@@ -98,7 +98,7 @@ nonisolated extension Loc {
         "前の版は退避": "Previous version is kept",
         "次から聞かない": "Won't ask next time",
         "今後もこうする": "Always do this",
-        "（キー: !、CLI では答えの後ろに !）": "(key: !; in the CLI, add ! after the answer)",
+        "（キー: !）": "(key: !)",
         "どこのルールにしますか？": "Where should this rule apply?",
         "全体": "Everywhere",
         "ルールの予告：": "Rule preview: ",

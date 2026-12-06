@@ -215,7 +215,7 @@ struct ConflictCard: View {
         Toggle(isOn: $remember.animation(.snappy)) {
             HStack(spacing: 8) {
                 Text(Loc.t("今後もこうする")).sfont(.callout, bold: true)
-                Text(Loc.t("（キー: !、CLI では答えの後ろに !）")).sfont(.caption).foregroundStyle(.secondary)
+                Text(Loc.t("（キー: !）")).sfont(.caption).foregroundStyle(.secondary)
             }
         }
         .toggleStyle(.checkbox)

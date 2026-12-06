@@ -446,7 +446,6 @@ public static partial class Loc
         ["片付けられなかったもの："] = "Couldn't clean up: ",
         ["{0} では消さない設定なので、消す答えは出していません"] = "Deleting is off for {0}, so delete isn't offered",
         ["今後もこうする"] = "Always do this",
-        ["（キー: !、CLI では答えの後ろに !）"] = "(key: !; in the CLI, add ! after the answer)",
         ["ルールの予告："] = "Rule preview: ",
         ["「{0}」で{1}とき → {2}。次からはここで聞きません"] = "in “{0}”, when {1} → {2}. I won't ask here next time",
         ["そろえたい 2 か所を選んで、新しい組を作る（⌘N）"] = "Choose two places to keep in sync and make a new pair (⌘N)",
