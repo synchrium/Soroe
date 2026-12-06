@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Soroe のアイコン（案 F2）：行き来する矢印。PC の色（ピンク）と NAS の色（緑）。緑には黒い縁取り、ピンクには縁なし。線ではなく塗りの形で -->
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2A30"/><stop offset="1" stop-color="#141417"/></linearGradient></defs><rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect x="116.0" y="300.0" width="608.0" height="168" rx="84.0" fill="#FF6FA8" transform="rotate(0.0 420.0 384.0)"/>
+  <rect x="442.9" y="220.0" width="394.3" height="168" rx="84.0" fill="#FF6FA8" transform="rotate(45.0 640.0 304.0)"/>
+  <rect x="442.9" y="380.0" width="394.3" height="168" rx="84.0" fill="#FF6FA8" transform="rotate(-45.0 640.0 464.0)"/>
+  <rect x="300.0" y="556.0" width="608.0" height="168" rx="84.0" fill="#0b0b0d" stroke="#0b0b0d" stroke-width="64" stroke-linejoin="round" transform="rotate(180.0 604.0 640.0)"/>
+  <rect x="186.9" y="476.0" width="394.3" height="168" rx="84.0" fill="#0b0b0d" stroke="#0b0b0d" stroke-width="64" stroke-linejoin="round" transform="rotate(135.0 384.0 560.0)"/>
+  <rect x="186.9" y="636.0" width="394.3" height="168" rx="84.0" fill="#0b0b0d" stroke="#0b0b0d" stroke-width="64" stroke-linejoin="round" transform="rotate(-135.0 384.0 720.0)"/>
+  <rect x="300.0" y="556.0" width="608.0" height="168" rx="84.0" fill="#62D6B4" transform="rotate(180.0 604.0 640.0)"/>
+  <rect x="186.9" y="476.0" width="394.3" height="168" rx="84.0" fill="#62D6B4" transform="rotate(135.0 384.0 560.0)"/>
+  <rect x="186.9" y="636.0" width="394.3" height="168" rx="84.0" fill="#62D6B4" transform="rotate(-135.0 384.0 720.0)"/>
+</svg>

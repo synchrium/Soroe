@@ -1,0 +1,111 @@
+<Application x:Class="Soroe.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnMainWindowClose">
+    <!--
+      Soroe の見た目の決まり。色・文字の大きさは Look.Apply() がリソースに入れる（DynamicResource で使う）。
+      Mac 版と同じく、角の丸いカード・丸いボタン・色の付いたチップ
+    -->
+    <Application.Resources>
+        <FontFamily x:Key="Ui">Segoe UI Variable Text, Yu Gothic UI, Meiryo UI</FontFamily>
+        <FontFamily x:Key="Icons">Segoe Fluent Icons, Segoe MDL2 Assets</FontFamily>
+
+        <!-- 文字 -->
+        <Style x:Key="Text" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="{StaticResource Ui}" />
+            <Setter Property="FontSize" Value="{DynamicResource FontBody}" />
+            <Setter Property="Foreground" Value="{DynamicResource Ink}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style x:Key="Large" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+            <Setter Property="FontSize" Value="{DynamicResource FontLarge}" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="TextWrapping" Value="NoWrap" />
+        </Style>
+        <Style x:Key="Title" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+            <Setter Property="FontSize" Value="{DynamicResource FontTitle}" />
+            <Setter Property="FontWeight" Value="Bold" />
+        </Style>
+        <Style x:Key="Head" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+            <Setter Property="FontWeight" Value="Bold" />
+        </Style>
+        <Style x:Key="Callout" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+            <Setter Property="FontSize" Value="{DynamicResource FontCallout}" />
+        </Style>
+        <Style x:Key="Sub" TargetType="TextBlock" BasedOn="{StaticResource Callout}">
+            <Setter Property="Foreground" Value="{DynamicResource Ink2}" />
+        </Style>
+        <Style x:Key="Caption" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+            <Setter Property="FontSize" Value="{DynamicResource FontCaption}" />
+            <Setter Property="Foreground" Value="{DynamicResource Ink2}" />
+        </Style>
+        <Style x:Key="Icon" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="{StaticResource Icons}" />
+            <Setter Property="FontSize" Value="{DynamicResource FontTitle}" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+
+        <!-- 角の丸いカード -->
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background" Value="{DynamicResource CardBg}" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="18" />
+        </Style>
+
+        <!-- ふつうのボタン（Windows 11 の標準のボタンに近い形：角を少しだけ丸め、細い縁。12-02 に丸い楕円から変えた） -->
+        <Style x:Key="Pill" TargetType="Button">
+            <Setter Property="FontFamily" Value="{StaticResource Ui}" />
+            <Setter Property="FontSize" Value="{DynamicResource FontCallout}" />
+            <Setter Property="Foreground" Value="{DynamicResource Ink}" />
+            <Setter Property="Background" Value="{DynamicResource ButtonBg}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Line}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="Padding" Value="14,5" />
+            <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="b" Background="{TemplateBinding Background}" CornerRadius="4"
+                                BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="b" Property="Opacity" Value="0.85" />
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="b" Property="Opacity" Value="0.7" />
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="b" Property="Opacity" Value="0.4" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- いちばん押してほしいボタン（差し色で塗る。1 つの画面に 1 つだけ） -->
+        <Style x:Key="Primary" TargetType="Button" BasedOn="{StaticResource Pill}">
+            <Setter Property="Foreground" Value="{DynamicResource OnAccent}" />
+            <Setter Property="Background" Value="{DynamicResource AccentMain}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource AccentMain}" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+        </Style>
+        <!-- 文字だけのボタン -->
+        <Style x:Key="Link" TargetType="Button" BasedOn="{StaticResource Pill}">
+            <Setter Property="Foreground" Value="{DynamicResource AccentMain}" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Padding" Value="6,4" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+
+        <!-- 色の付いたチップ（Tag に地の色、Foreground に文字の色） -->
+        <Style x:Key="Chip" TargetType="Border">
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Padding" Value="12,6" />
+            <Setter Property="Margin" Value="0,0,10,0" />
+        </Style>
+    </Application.Resources>
+</Application>

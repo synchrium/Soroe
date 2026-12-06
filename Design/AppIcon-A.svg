@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- A：2 枚のパネルが合わさって ✓（「そろいました」の画面と同じ形） -->
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2A30"/><stop offset="1" stop-color="#141417"/></linearGradient></defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect x="172" y="292" width="300" height="440" rx="56" fill="#FF6FA8"/>
+  <rect x="552" y="292" width="300" height="440" rx="56" fill="#62D6B4"/>
+  <rect x="452" y="292" width="120" height="440" fill="#1D4A3F"/>
+  <path d="M440 520 L497 578 L600 450" fill="none" stroke="#62D6B4" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

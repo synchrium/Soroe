@@ -1,0 +1,13 @@
+<Project>
+  <!--
+    ビルドの出力（bin/obj）を 1 か所にまとめる（Hayami と同じ）。
+    Windows では共有フォルダーの外（ローカル）に出す：速く、Mac のビルドとぶつからない。
+  -->
+  <PropertyGroup>
+    <ArtifactsPath Condition="'$(OS)' == 'Windows_NT'">$(LOCALAPPDATA)\Soroe-build</ArtifactsPath>
+    <ArtifactsPath Condition="'$(OS)' != 'Windows_NT'">$(MSBuildThisFileDirectory)artifacts</ArtifactsPath>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

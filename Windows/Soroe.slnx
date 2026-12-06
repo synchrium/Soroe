@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Soroe/Soroe.csproj" />
+  <Project Path="SoroeCore/SoroeCore.csproj" />
+  <Project Path="SoroeCore.Tests/SoroeCore.Tests.csproj" />
+</Solution>

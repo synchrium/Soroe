@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- C：左右の矢印が向かい合って、真ん中で ✓（2 か所を行き来してそろう） -->
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2A30"/><stop offset="1" stop-color="#141417"/></linearGradient></defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <path d="M190 400 H600" stroke="#FF6FA8" stroke-width="72" stroke-linecap="round"/>
+  <path d="M520 300 L640 400 L520 500" fill="none" stroke="#FF6FA8" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M834 624 H424" stroke="#62D6B4" stroke-width="72" stroke-linecap="round"/>
+  <path d="M504 524 L384 624 L504 724" fill="none" stroke="#62D6B4" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

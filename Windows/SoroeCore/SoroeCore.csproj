@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Soroe の中身（組・前回の記録・ルール・何をするかの判断・そろえる）。
+    Mac の SoroeCore（Swift）を移したもの。保存の形（pairs.json・state・rules・logs）も同じ。
+    画面（WPF）からは使うだけ。Windows の機能に頼らないので、Mac の dotnet でもテストできる
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Soroe.Core</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>Soroe</Product>
+    <Company>synchrium</Company>
+    <Copyright>Copyright (c) 2026 synchrium</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="SoroeCore.Tests" />
+  </ItemGroup>
+
+</Project>

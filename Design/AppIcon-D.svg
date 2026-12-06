@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- D：PC と NAS（2 つの箱）の間をつなぐ帯に ✓。Mac 版の左右のカードの色 -->
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2A30"/><stop offset="1" stop-color="#141417"/></linearGradient></defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect x="150" y="360" width="250" height="300" rx="44" fill="none" stroke="#FF6FA8" stroke-width="40"/>
+  <rect x="624" y="360" width="250" height="300" rx="44" fill="none" stroke="#62D6B4" stroke-width="40"/>
+  <rect x="400" y="470" width="224" height="80" fill="#3A3A40"/>
+  <circle cx="512" cy="510" r="118" fill="#FF6FA8"/>
+  <path d="M458 512 L496 550 L568 470" fill="none" stroke="#2A0A17" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
